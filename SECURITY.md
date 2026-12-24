@@ -6,7 +6,7 @@ Please do **not** report security vulnerabilities through public GitHub
 issues, since those are visible to everyone before a fix is in place.
 
 Instead, report privately via a [private security advisory](
-https://github.com/briantimmer/nv.nvim/security/advisories/new), which keeps the
+https://github.com/btdstudio/nv.nvim/security/advisories/new), which keeps the
 discussion confidential.
 
 Please include:
